@@ -184,6 +184,8 @@ mouseBox.addEventListener("mouseout", function () {
 
 mouseBox.addEventListener("mousedown", function () {
     console.log("Mouse button pressed");
+    document.getElementById("mouseResult").innerText =
+        "Mouse button pressed!";
 });
 
 mouseBox.addEventListener("mouseup", function () {
