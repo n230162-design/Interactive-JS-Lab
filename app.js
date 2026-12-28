@@ -54,7 +54,7 @@ function normalFunction() {
 // Function Expression
 var expressionFunction = function() {
     document.getElementById("funResult").innerHTML =
-        "This is a function expression.";
+        "This is[] a function expression.";
 };
 
 // Arrow Function

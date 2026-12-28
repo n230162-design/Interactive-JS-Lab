@@ -28,6 +28,8 @@ section {
     border-radius: 8px;
 }
 
+
+
 h2 {
     color: #263b50;
 }
@@ -88,4 +90,47 @@ footer {
     section {
         margin: 10px;
     }
+}
+
+ //  GSAP HEADING ANIMATIONS
+
+header h1,
+header p,
+section h2 {
+    will-change: transform, opacity;
+}
+/* =================================
+   VANTA BACKGROUND - TYPEWRITER
+================================= */
+
+#typewriter {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background-color: #101b2b;
+    color: white;
+
+    min-height: 200px;
+    height: auto;
+    padding: 40px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+/* Keep the Vanta canvas behind the text */
+#typewriter canvas {
+    position: absolute !important;
+    inset: 0;
+    z-index: -1 !important;
+}
+
+/* Typewriter text */
+#typewriter {
+    font-size: 28px;
+    font-weight: bold;
 }
